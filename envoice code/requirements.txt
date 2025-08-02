@@ -1,0 +1,9 @@
+# File: requirements.txt
+openai
+pandas
+openpyxl
+python-dotenv
+PyMuPDF
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
